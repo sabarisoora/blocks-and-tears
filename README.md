@@ -49,6 +49,16 @@ GitHub does not allow files over 100 MB, so the larger videos here are compresse
 | 2 | [The Lunch Thief, Part 2](new-30/02-the-lunch-thief-part-2.mp4) | 0:40 |
 <!-- /new30 -->
 
+<!-- bells -->
+## Eleven Bells
+
+A 5-part mystery series. 1 of 5 parts are here so far. All are vertical 1080x1920.
+
+| Part | Video | Length |
+|---|---|---|
+| 1 | [The Boy From the Sea](eleven-bells/eleven-bells-part-1.mp4) | 2:02 |
+<!-- /bells -->
+
 ## Other files
 
 - [Scripts](scripts/all-22-scripts.txt): the spoken lines for every video
