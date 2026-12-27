@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](the-worlds-worst-thief.mp4) · 2:05
 
 **Narrator:** I broke into a house to steal a television. I left with a haircut, a sandwich, and a grandmother.  
 I was a new thief. My mask was a sock. I forgot to cut the holes. So I robbed a mailbox first.  
