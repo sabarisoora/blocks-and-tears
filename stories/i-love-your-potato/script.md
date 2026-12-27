@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](i-love-your-potato-part-1.mp4) · 0:47
 
 **Narrator:** The first thing I ever said to my wife was, I love your potato.  
 Her name was June. New girl. Everybody talked to her. And she never answered.  
