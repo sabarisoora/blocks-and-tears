@@ -44,7 +44,7 @@ Say hi to Biscuit. He can finally stay.
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](returned-seven-times-part-3.mp4) · 0:50
 
 **Narrator:** Biscuit got old. His face turned white. He couldn't do the stairs. So I moved my bed down to him.  
 The doctor said, it's almost time. And I didn't know how to say goodbye.  
