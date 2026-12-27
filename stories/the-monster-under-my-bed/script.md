@@ -103,7 +103,7 @@ Then I saw it. Sewn into the blanket, in the worst handwriting in the world.
 
 ## Part 3: Goodnight, Gerald
 
-Video coming soon.
+[Watch the video](the-monster-under-my-bed-part-3.mp4) · 2:12
 
 **Gerald:** I had been invisible for eighteen years, when somebody put a foot on the floor.  
 Let me explain. Theo kept his promise. Every night, wherever he was, he said it out loud. I'm scared, Gerald.  
