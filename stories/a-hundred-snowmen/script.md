@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](a-hundred-snowmen-part-1.mp4) · 0:41
 
 **Narrator:** My little brother could see snow. But he was never allowed to touch it.  
 Leo was six. He was very sick. One cold could kill him. So he lived behind a window.  
