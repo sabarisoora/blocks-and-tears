@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**29 videos** in 32 stories, with 33 more on the way. All are vertical 1080x1920.
+**29 videos** in 33 stories, with 36 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -32,10 +32,11 @@ Each video is a complete story.
 
 ## Heart-warming stories
 
-10 stories, 3 parts each.
+11 stories, 3 parts each.
 
 | Story | Videos | Script |
 |---|---|---|
+| [The Monster Under My Bed](stories/the-monster-under-my-bed) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/the-monster-under-my-bed/script.md) |
 | [Good Night, Dad](stories/good-night-dad) | [Part 1](stories/good-night-dad/good-night-dad-part-1.mp4) 0:33 · [Part 2](stories/good-night-dad/good-night-dad-part-2.mp4) 0:43 · [Part 3](stories/good-night-dad/good-night-dad-part-3.mp4) 0:47 | [Read](stories/good-night-dad/script.md) |
 | [The Lunch Thief](stories/the-lunch-thief) | [Part 1](stories/the-lunch-thief/the-lunch-thief-part-1.mp4) 0:43 · [Part 2](stories/the-lunch-thief/the-lunch-thief-part-2.mp4) 0:40 · Part 3 (soon) | [Read](stories/the-lunch-thief/script.md) |
 | [Returned Seven Times](stories/returned-seven-times) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/returned-seven-times/script.md) |
