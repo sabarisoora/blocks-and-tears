@@ -26,7 +26,7 @@ He was her dad. Would you run?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](i-love-your-potato-part-2.mp4) · 0:49
 
 **June's dad:** Sit down. Lesson one.
 
