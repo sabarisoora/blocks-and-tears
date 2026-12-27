@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](i-joined-the-army-by-accident.mp4) · 2:12
 
 **Narrator:** I thought I was signing up for a free gym trial. It was the army.  
 In my defense, the poster said, get fit, make friends, free breakfast.  

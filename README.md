@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**29 videos** in 33 stories, with 36 more on the way. All are vertical 1080x1920.
+**30 videos** in 33 stories, with 35 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -24,7 +24,7 @@ Each video is a complete story.
 
 | Story | Videos | Script |
 |---|---|---|
-| [I Joined the Army by Accident](stories/i-joined-the-army-by-accident) | Soon | [Read](stories/i-joined-the-army-by-accident/script.md) |
+| [I Joined the Army by Accident](stories/i-joined-the-army-by-accident) | [Watch](stories/i-joined-the-army-by-accident/i-joined-the-army-by-accident.mp4) 2:12 | [Read](stories/i-joined-the-army-by-accident/script.md) |
 | [Grandma Destroyed My Whole Team](stories/grandma-destroyed-my-whole-team) | Soon | [Read](stories/grandma-destroyed-my-whole-team/script.md) |
 | [The World's Worst Thief](stories/the-worlds-worst-thief) | Soon | [Read](stories/the-worlds-worst-thief/script.md) |
 | [I Pretended to Be a Billionaire](stories/i-pretended-to-be-a-billionaire) | Soon | [Read](stories/i-pretended-to-be-a-billionaire/script.md) |
