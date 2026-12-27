@@ -54,7 +54,7 @@ Would you tell him he's a hero? Part two is next.
 
 ## Part 2: The Boy Who Pretended
 
-Video coming soon.
+[Watch the video](the-monster-under-my-bed-part-2.mp4) · 2:02
 
 **Gerald:** For ten years, a boy pretended to be scared of me. It was the only thing keeping me alive.  
 That night, I threw the King of Nightmares back down his hole. I'd like to say it was my strength. It was mostly the mint breath.  
