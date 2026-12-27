@@ -48,7 +48,7 @@ Leave a snowman for Leo.
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](a-hundred-snowmen-part-3.mp4) · 0:52
 
 **Narrator:** Leo was in the hospital for four months. And outside, it was getting warm.  
 One by one, the snowmen melted. I kept putting snow in our freezer. Until it was full.  
