@@ -92,7 +92,7 @@ And there I was. Alive. Eating an apple. I looked right at her.
 
 ## Part 3: The Summer Before
 
-Video coming soon.
+[Watch the video](eleven-bells-part-3.mp4) · 2:01
 
 **Narrator:** She crossed fifty years to find me. And I asked for her name.  
 In her time, Saltmere was grey. In mine, it was yellow, and red, and loud.  
