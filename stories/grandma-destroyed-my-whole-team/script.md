@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](grandma-destroyed-my-whole-team.mp4) · 2:18
 
 **Narrator:** The best player in the world just called me a wet sock. It was my grandma.  
 I play Block Battle. I'm ranked number nine in my country. Okay, my city. Okay, my building.  
