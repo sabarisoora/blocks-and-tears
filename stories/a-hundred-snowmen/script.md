@@ -24,7 +24,7 @@ Why was he crying?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](a-hundred-snowmen-part-2.mp4) · 0:50
 
 **Narrator:** Mister Crane kept every ball that landed in his yard. He yelled at dogs. He yelled at Christmas.  
 And there he was, at two in the morning, putting a carrot on a snowman.
