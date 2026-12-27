@@ -35,6 +35,16 @@ Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.
 
 GitHub does not allow files over 100 MB, so the larger videos here are compressed copies. The size and sound are the same as the originals.
 
+<!-- new30 -->
+## New stories
+
+10 stories, 3 parts each. 1 of 30 are here so far. All are vertical 1080x1920.
+
+| Story | Video | Length |
+|---|---|---|
+| 1 | [Good Night, Dad, Part 1](new-30/01-good-night-dad-part-1.mp4) | 0:33 |
+<!-- /new30 -->
+
 ## Other files
 
 - [Scripts](scripts/all-22-scripts.txt): the spoken lines for every video
