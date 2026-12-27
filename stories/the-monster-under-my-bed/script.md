@@ -4,7 +4,7 @@
 
 ## Part 1: Rule Number One
 
-Video coming soon.
+[Watch the video](the-monster-under-my-bed-part-1.mp4) · 2:05
 
 **Gerald:** I was sent to scare a little boy to death. He gave me a blanket.  
 In this world, every child has a monster. We live under the bed. We feed on fear. It's a job. The hours are terrible.  
