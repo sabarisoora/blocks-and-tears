@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](returned-seven-times-part-1.mp4) · 0:45
 
 **Narrator:** This dog got adopted seven times. And seven times, they brought him back.  
 His name was Biscuit. And he always carried his own leash, just in case.
