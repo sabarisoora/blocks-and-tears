@@ -12,7 +12,9 @@ Doctor. Pilot. Astronaut. So I wrote, billionaire. My finger slipped. For eleven
 I needed a helicopter. I rented a man with a leaf blower. He ran beside me for the wind.  
 I rented a suit. It was for a wedding cake. I mean, it was the suit from the top of the cake. Very small.  
 I had a gold watch. It was cheese. Do not wear cheese in July.  
-I walked in. Everybody looked. The leaf blower man said, whoosh.
+For my car, I had a very long limousine. It was a bus. I paid the driver two dollars, to call me sir.  
+I walked in. Everybody looked. The leaf blower man said, whoosh.  
+A man asked for my autograph. I panicked. I signed it, Billy Onaire.
 
 **Chad:** I flew here on my private jet. I have two. One is for the snacks.
 

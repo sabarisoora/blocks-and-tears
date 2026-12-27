@@ -13,9 +13,11 @@ They noticed. The boss looked at Gary. Gary looked at the boss. And Gary said no
 **The boss:** Finally! Somebody who listens!
 
 **Narrator:** By lunch, Gary had my desk. By three, he had an office. By five, I was bringing him water. In a bowl.  
+Gary made new rules. Naps at two. Everybody gets a belly rub. Nobody talks to the mailman.  
 In every meeting, they asked him, should we spend the money? If he barked, it was a yes. He barked at a squirrel. We bought a boat.  
 We sell printers.  
 And it worked. We sold printers from the boat. The company made ten million dollars. Gary was on a magazine.  
+He got a company car. He doesn't drive it. He just puts his head out of the window.  
 Then he did my yearly review. He looked at my work. He walked in a circle three times. And he sat on it.
 
 **The boss:** Wow. He really took his time with yours.

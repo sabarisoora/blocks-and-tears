@@ -8,17 +8,20 @@ Video coming soon.
 
 **Narrator:** I broke into a house to steal a television. I left with a haircut, a sandwich, and a grandmother.  
 I was a new thief. My mask was a sock. I forgot to cut the holes. So I robbed a mailbox first.  
+I had all the tools. A rope. A torch. And a sandwich, for emergencies. The emergency was in the car. I was hungry.  
 Then I climbed in through the window. Quiet, like a cat. A cat falling on a piano.  
 The light came on. And there was an old lady, with a rolling pin.
 
 **Old lady:** You're late.
 
 **Narrator:** She thought I was the plumber.  
-So I fixed the sink. What was I going to do, say no? She had a rolling pin.
+So I fixed the sink. What was I going to do, say no? She had a rolling pin.  
+Then she made me take my shoes off. I was robbing the house in my socks. Well, one sock. The other one was on my face.
 
 **Old lady:** Lovely. Now the roof.
 
 **Narrator:** I fixed the roof. I painted the fence. I walked a dog. At four in the morning. The dog was not even hers.  
+Then the neighbors came out. They saw how good the fence was. I got three more jobs. And a business card.  
 Then she looked at my hair, and got the scissors.
 
 **Old lady:** Short on the sides. You look like a mop with a job.
