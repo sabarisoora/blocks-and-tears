@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**33 videos** in 33 stories, with 32 more on the way. All are vertical 1080x1920.
+**34 videos** in 33 stories, with 31 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -28,7 +28,7 @@ Each video is a complete story.
 | [Grandma Destroyed My Whole Team](stories/grandma-destroyed-my-whole-team) | [Watch](stories/grandma-destroyed-my-whole-team/grandma-destroyed-my-whole-team.mp4) 2:18 | [Read](stories/grandma-destroyed-my-whole-team/script.md) |
 | [The World's Worst Thief](stories/the-worlds-worst-thief) | [Watch](stories/the-worlds-worst-thief/the-worlds-worst-thief.mp4) 2:05 | [Read](stories/the-worlds-worst-thief/script.md) |
 | [I Pretended to Be a Billionaire](stories/i-pretended-to-be-a-billionaire) | [Watch](stories/i-pretended-to-be-a-billionaire/i-pretended-to-be-a-billionaire.mp4) 2:12 | [Read](stories/i-pretended-to-be-a-billionaire/script.md) |
-| [My Dog Became My Boss](stories/my-dog-became-my-boss) | Soon | [Read](stories/my-dog-became-my-boss/script.md) |
+| [My Dog Became My Boss](stories/my-dog-became-my-boss) | [Watch](stories/my-dog-became-my-boss/my-dog-became-my-boss.mp4) 2:02 | [Read](stories/my-dog-became-my-boss/script.md) |
 
 ## Heart-warming stories
 

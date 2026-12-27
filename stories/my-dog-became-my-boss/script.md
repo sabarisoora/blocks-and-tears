@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](my-dog-became-my-boss.mp4) · 2:02
 
 **Narrator:** My dog got promoted before me. He can't even read.  
 I was late for work. So I brought my dog, Gary. I put a tie on him. I thought, nobody will notice.  
