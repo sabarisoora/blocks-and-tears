@@ -24,7 +24,7 @@ Why do you think he barked at them?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](returned-seven-times-part-2.mp4) · 0:42
 
 **Narrator:** Biscuit saved my sister. But he got brought back seven times, for barking at night.  
 So I asked for the list. Seven names. And I called the first one.  
