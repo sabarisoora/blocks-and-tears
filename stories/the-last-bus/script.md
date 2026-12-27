@@ -47,7 +47,7 @@ Do you think they forgot him?
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](the-last-bus-part-3.mp4) · 0:52
 
 **Narrator:** The first stop was empty. The second one, too. Gus drove his last bus all alone.  
 Then he turned onto my street. The one with no lights.  
