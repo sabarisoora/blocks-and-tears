@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](i-pretended-to-be-a-billionaire.mp4) · 2:12
 
 **Narrator:** I told my whole old class I was a billionaire. I had eleven dollars. And a coupon.  
 It started with one message. Class reunion. Tell us what you do now. And everybody wrote amazing things.  
