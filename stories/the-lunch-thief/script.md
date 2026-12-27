@@ -49,7 +49,7 @@ She always knew who the sandwiches were for.
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](the-lunch-thief-part-3.mp4) · 0:50
 
 **Narrator:** Then one day the fence was empty. Eli and Lily were gone. Nobody knew where.  
 Twenty years went by. And my mom got old. And then, she got sick.  
