@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**38 videos** in 33 stories, with 27 more on the way. All are vertical 1080x1920.
+**39 videos** in 33 stories, with 26 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -16,7 +16,7 @@ A 5-part mystery series.
 
 | Story | Videos | Script |
 |---|---|---|
-| [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · [Part 2](stories/eleven-bells/eleven-bells-part-2.mp4) 2:02 · [Part 3](stories/eleven-bells/eleven-bells-part-3.mp4) 2:01 · Part 4 (soon) · Part 5 (soon) | [Read](stories/eleven-bells/script.md) |
+| [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · [Part 2](stories/eleven-bells/eleven-bells-part-2.mp4) 2:02 · [Part 3](stories/eleven-bells/eleven-bells-part-3.mp4) 2:01 · [Part 4](stories/eleven-bells/eleven-bells-part-4.mp4) 2:03 · Part 5 (soon) | [Read](stories/eleven-bells/script.md) |
 
 ## Comedies
 

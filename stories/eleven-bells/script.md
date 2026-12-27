@@ -136,7 +136,7 @@ Who would you save first?
 
 ## Part 4: The Storm
 
-Video coming soon.
+[Watch the video](eleven-bells-part-4.mp4) · 2:03
 
 **Narrator:** I want you to know, I was not trying to be a hero. I just heard a boy crying in the water.  
 Eleven fishing boats were out that night. The sea picked them up like toys.  
