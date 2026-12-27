@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](the-last-bus-part-1.mp4) · 0:45
 
 **Narrator:** The driver of the last bus never drove away. Not until I was inside my house.  
 I was sixteen. I worked nights at a gas station. And I took bus nine home. Always alone.  
