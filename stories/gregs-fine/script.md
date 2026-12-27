@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](gregs-fine-part-1.mp4) · 0:43
 
 **Narrator:** I had one rule for my stepdad. Don't ever call yourself my dad.  
 I was eight. He got down on one knee, and he shook my hand.
