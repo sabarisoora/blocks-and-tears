@@ -46,7 +46,7 @@ Would you have opened that letter?
 
 ## Part 2: What the Sea Takes
 
-Video coming soon.
+[Watch the video](eleven-bells-part-2.mp4) · 2:02
 
 **Narrator:** The letter said, don't let him love you. It came about three weeks too late.  
 Wren hid me in the old boathouse. She brought me bread, dry socks, and a hundred questions.  
