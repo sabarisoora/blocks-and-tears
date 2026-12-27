@@ -25,7 +25,7 @@ Who do you think she was?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](the-last-bus-part-2.mp4) · 0:47
 
 **Narrator:** I asked him about the girl in the photo. He turned the engine off.
 
