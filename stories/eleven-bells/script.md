@@ -181,7 +181,7 @@ One part left. What would you say to your mom?
 
 ## Part 5: Eleven Bells
 
-Video coming soon.
+[Watch the video](eleven-bells-part-5.mp4) · 2:09
 
 **Narrator:** Wren woke up at home. Her own time. And nobody beside her.  
 Everything was back. Everything, except the two people she loved.  
