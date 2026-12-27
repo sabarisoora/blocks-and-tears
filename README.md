@@ -4,63 +4,89 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-## Videos
+**28 videos** in 27 stories, with 29 more on the way. All are vertical 1080x1920.
 
-22 videos in posting order. All are vertical 1080x1920.
+Each story has its own folder in [`stories`](stories) with its videos and its script.
 
-| Day | Video | Length |
-|---|---|---|
-| 1 | [The City That Walked, Part 1](videos/day1-1-city-that-walked-part-1.mp4) | 0:47 |
-| 2 | [The City That Walked, Part 2](videos/day2-1-city-that-walked-part-2.mp4) | 0:51 |
-| 2 | [The Masked Champion, Part 1](videos/day2-2-masked-champion-part-1.mp4) | 0:43 |
-| 3 | [The City That Walked, Part 3](videos/day3-1-city-that-walked-part-3.mp4) | 0:55 |
-| 3 | [The Masked Champion, Part 2](videos/day3-2-masked-champion-part-2.mp4) | 0:50 |
-| 3 | [The King's Taster](videos/day3-3-the-kings-taster.mp4) | 1:23 |
-| 4 | [The Masked Champion, Part 3](videos/day4-1-masked-champion-part-3.mp4) | 0:51 |
-| 4 | [Tomorrow's Phone, Part 1](videos/day4-2-tomorrows-phone-part-1.mp4) | 0:50 |
-| 4 | [The Last Egg](videos/day4-3-the-last-egg.mp4) | 1:11 |
-| 4 | [The Empty Seat](videos/day4-4-the-empty-seat.mp4) | 1:10 |
-| 5 | [Tomorrow's Phone, Part 2](videos/day5-1-tomorrows-phone-part-2.mp4) | 0:49 |
-| 5 | [Wait Here](videos/day5-2-wait-here.mp4) | 1:19 |
-| 5 | [Ten Seconds](videos/day5-3-ten-seconds.mp4) | 1:14 |
-| 5 | [The Giant Who Never Moved](videos/day5-4-the-giant-who-never-moved.mp4) | 1:21 |
-| 6 | [Tomorrow's Phone, Part 3](videos/day6-1-tomorrows-phone-part-3.mp4) | 0:54 |
-| 6 | [Floor 100](videos/day6-2-floor-100.mp4) | 1:10 |
-| 6 | [The Boy Who Sold His Shadow](videos/day6-3-the-boy-who-sold-his-shadow.mp4) | 1:03 |
-| 6 | [The Last Lantern](videos/day6-4-the-last-lantern.mp4) | 1:50 |
-| 7 | [The Three Doors, Part 1](videos/day7-1-the-three-doors-part-1.mp4) | 1:57 |
-| 7 | [X Marks](videos/day7-2-x-marks.mp4) | 1:09 |
-| 7 | [The Boy Behind the Wall](videos/day7-3-the-boy-behind-the-wall.mp4) | 1:09 |
-| 7 | [The Midnight Train](videos/day7-4-the-midnight-train.mp4) | 2:14 |
+**[Download everything as a ZIP](https://github.com/sabarisoora/blocks-and-tears/archive/refs/heads/main.zip)**
 
-GitHub does not allow files over 100 MB, so the larger videos here are compressed copies. The size and sound are the same as the originals.
-
-<!-- new30 -->
-## New stories
-
-10 stories, 3 parts each. 5 of 30 are here so far. All are vertical 1080x1920.
-
-| Story | Video | Length |
-|---|---|---|
-| 1 | [Good Night, Dad, Part 1](new-30/01-good-night-dad-part-1.mp4) | 0:33 |
-| 1 | [Good Night, Dad, Part 2](new-30/01-good-night-dad-part-2.mp4) | 0:43 |
-| 1 | [Good Night, Dad, Part 3](new-30/01-good-night-dad-part-3.mp4) | 0:47 |
-| 2 | [The Lunch Thief, Part 1](new-30/02-the-lunch-thief-part-1.mp4) | 0:43 |
-| 2 | [The Lunch Thief, Part 2](new-30/02-the-lunch-thief-part-2.mp4) | 0:40 |
-<!-- /new30 -->
-
-<!-- bells -->
 ## Eleven Bells
 
-A 5-part mystery series. 1 of 5 parts are here so far. All are vertical 1080x1920.
+A 5-part mystery series.
 
-| Part | Video | Length |
+| Story | Videos | Script |
 |---|---|---|
-| 1 | [The Boy From the Sea](eleven-bells/eleven-bells-part-1.mp4) | 2:02 |
-<!-- /bells -->
+| [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · Part 2 (soon) · Part 3 (soon) · Part 4 (soon) · Part 5 (soon) | [Read](stories/eleven-bells/script.md) |
 
-## Other files
+## Heart-warming stories
 
-- [Scripts](scripts/all-22-scripts.txt): the spoken lines for every video
-- [Posting plan](posting-plan.html): captions and pinned comments for the first 7 days (download it and open it in a browser)
-- [Logo](logo/)
+10 stories, 3 parts each.
+
+| Story | Videos | Script |
+|---|---|---|
+| [Good Night, Dad](stories/good-night-dad) | [Part 1](stories/good-night-dad/good-night-dad-part-1.mp4) 0:33 · [Part 2](stories/good-night-dad/good-night-dad-part-2.mp4) 0:43 · [Part 3](stories/good-night-dad/good-night-dad-part-3.mp4) 0:47 | [Read](stories/good-night-dad/script.md) |
+| [The Lunch Thief](stories/the-lunch-thief) | [Part 1](stories/the-lunch-thief/the-lunch-thief-part-1.mp4) 0:43 · [Part 2](stories/the-lunch-thief/the-lunch-thief-part-2.mp4) 0:40 · Part 3 (soon) | [Read](stories/the-lunch-thief/script.md) |
+| [Returned Seven Times](stories/returned-seven-times) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/returned-seven-times/script.md) |
+| [I Love Your Potato](stories/i-love-your-potato) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/i-love-your-potato/script.md) |
+| [The Last Bus](stories/the-last-bus) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/the-last-bus/script.md) |
+| [A Hundred Snowmen](stories/a-hundred-snowmen) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/a-hundred-snowmen/script.md) |
+| [Greg's Fine](stories/gregs-fine) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/gregs-fine/script.md) |
+| [The Girl in the Margins](stories/the-girl-in-the-margins) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/the-girl-in-the-margins/script.md) |
+| [The Note in My Locker](stories/the-note-in-my-locker) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/the-note-in-my-locker/script.md) |
+| [Nobody Came](stories/nobody-came) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/nobody-came/script.md) |
+
+## First stories
+
+| Story | Videos | Script |
+|---|---|---|
+| [The City That Walked](stories/the-city-that-walked) | [Part 1](stories/the-city-that-walked/the-city-that-walked-part-1.mp4) 0:47 · [Part 2](stories/the-city-that-walked/the-city-that-walked-part-2.mp4) 0:50 · [Part 3](stories/the-city-that-walked/the-city-that-walked-part-3.mp4) 0:55 | [Read](stories/the-city-that-walked/script.md) |
+| [The Masked Champion](stories/the-masked-champion) | [Part 1](stories/the-masked-champion/the-masked-champion-part-1.mp4) 0:43 · [Part 2](stories/the-masked-champion/the-masked-champion-part-2.mp4) 0:49 · [Part 3](stories/the-masked-champion/the-masked-champion-part-3.mp4) 0:51 | [Read](stories/the-masked-champion/script.md) |
+| [The King's Taster](stories/the-kings-taster) | [Watch](stories/the-kings-taster/the-kings-taster.mp4) 1:23 | [Read](stories/the-kings-taster/script.md) |
+| [Tomorrow's Phone](stories/tomorrows-phone) | [Part 1](stories/tomorrows-phone/tomorrows-phone-part-1.mp4) 0:49 · [Part 2](stories/tomorrows-phone/tomorrows-phone-part-2.mp4) 0:48 · [Part 3](stories/tomorrows-phone/tomorrows-phone-part-3.mp4) 0:54 | [Read](stories/tomorrows-phone/script.md) |
+| [The Last Egg](stories/the-last-egg) | [Watch](stories/the-last-egg/the-last-egg.mp4) 1:11 | [Read](stories/the-last-egg/script.md) |
+| [The Empty Seat](stories/the-empty-seat) | [Watch](stories/the-empty-seat/the-empty-seat.mp4) 1:09 | [Read](stories/the-empty-seat/script.md) |
+| [Wait Here](stories/wait-here) | [Watch](stories/wait-here/wait-here.mp4) 1:18 | [Read](stories/wait-here/script.md) |
+| [Ten Seconds](stories/ten-seconds) | [Watch](stories/ten-seconds/ten-seconds.mp4) 1:13 | [Read](stories/ten-seconds/script.md) |
+| [The Giant Who Never Moved](stories/the-giant-who-never-moved) | [Watch](stories/the-giant-who-never-moved/the-giant-who-never-moved.mp4) 1:21 | [Read](stories/the-giant-who-never-moved/script.md) |
+| [Floor 100](stories/floor-100) | [Watch](stories/floor-100/floor-100.mp4) 1:10 | [Read](stories/floor-100/script.md) |
+| [The Boy Who Sold His Shadow](stories/the-boy-who-sold-his-shadow) | [Watch](stories/the-boy-who-sold-his-shadow/the-boy-who-sold-his-shadow.mp4) 1:03 | [Read](stories/the-boy-who-sold-his-shadow/script.md) |
+| [The Last Lantern](stories/the-last-lantern) | [Watch](stories/the-last-lantern/the-last-lantern.mp4) 1:49 | [Read](stories/the-last-lantern/script.md) |
+| [The Three Doors](stories/the-three-doors) | [Part 1](stories/the-three-doors/the-three-doors-part-1.mp4) 1:56 | [Read](stories/the-three-doors/script.md) |
+| [X Marks](stories/x-marks) | [Watch](stories/x-marks/x-marks.mp4) 1:08 | [Read](stories/x-marks/script.md) |
+| [The Boy Behind the Wall](stories/the-boy-behind-the-wall) | [Watch](stories/the-boy-behind-the-wall/the-boy-behind-the-wall.mp4) 1:09 | [Read](stories/the-boy-behind-the-wall/script.md) |
+| [The Midnight Train](stories/the-midnight-train) | [Watch](stories/the-midnight-train/the-midnight-train.mp4) 2:13 | [Read](stories/the-midnight-train/script.md) |
+
+## Posting order for the first week
+
+| Day | Video |
+|---|---|
+| 1 | [The City That Walked, Part 1](stories/the-city-that-walked/the-city-that-walked-part-1.mp4) |
+| 2 | [The City That Walked, Part 2](stories/the-city-that-walked/the-city-that-walked-part-2.mp4) |
+| 2 | [The Masked Champion, Part 1](stories/the-masked-champion/the-masked-champion-part-1.mp4) |
+| 3 | [The City That Walked, Part 3](stories/the-city-that-walked/the-city-that-walked-part-3.mp4) |
+| 3 | [The Masked Champion, Part 2](stories/the-masked-champion/the-masked-champion-part-2.mp4) |
+| 3 | [The King's Taster](stories/the-kings-taster/the-kings-taster.mp4) |
+| 4 | [The Masked Champion, Part 3](stories/the-masked-champion/the-masked-champion-part-3.mp4) |
+| 4 | [Tomorrow's Phone, Part 1](stories/tomorrows-phone/tomorrows-phone-part-1.mp4) |
+| 4 | [The Last Egg](stories/the-last-egg/the-last-egg.mp4) |
+| 4 | [The Empty Seat](stories/the-empty-seat/the-empty-seat.mp4) |
+| 5 | [Tomorrow's Phone, Part 2](stories/tomorrows-phone/tomorrows-phone-part-2.mp4) |
+| 5 | [Wait Here](stories/wait-here/wait-here.mp4) |
+| 5 | [Ten Seconds](stories/ten-seconds/ten-seconds.mp4) |
+| 5 | [The Giant Who Never Moved](stories/the-giant-who-never-moved/the-giant-who-never-moved.mp4) |
+| 6 | [Tomorrow's Phone, Part 3](stories/tomorrows-phone/tomorrows-phone-part-3.mp4) |
+| 6 | [Floor 100](stories/floor-100/floor-100.mp4) |
+| 6 | [The Boy Who Sold His Shadow](stories/the-boy-who-sold-his-shadow/the-boy-who-sold-his-shadow.mp4) |
+| 6 | [The Last Lantern](stories/the-last-lantern/the-last-lantern.mp4) |
+| 7 | [The Three Doors, Part 1](stories/the-three-doors/the-three-doors-part-1.mp4) |
+| 7 | [X Marks](stories/x-marks/x-marks.mp4) |
+| 7 | [The Boy Behind the Wall](stories/the-boy-behind-the-wall/the-boy-behind-the-wall.mp4) |
+| 7 | [The Midnight Train](stories/the-midnight-train/the-midnight-train.mp4) |
+
+Captions and pinned comments are in the [posting plan](posting-plan.html). Download it and open it in a browser.
+
+## About the files
+
+GitHub does not allow files over 100 MB, so the larger videos are compressed copies in the same size.
+
+The channel logo is in [`logo`](logo).
