@@ -46,7 +46,7 @@ What should be the first thing she hears?
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](i-love-your-potato-part-3.mp4) · 0:51
 
 **Narrator:** June could hear. For the first time in her life. And everybody was waiting for me to talk.  
 I practiced for weeks. I had a whole speech.  
