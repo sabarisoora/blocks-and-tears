@@ -38,13 +38,14 @@ GitHub does not allow files over 100 MB, so the larger videos here are compresse
 <!-- new30 -->
 ## New stories
 
-10 stories, 3 parts each. 3 of 30 are here so far. All are vertical 1080x1920.
+10 stories, 3 parts each. 4 of 30 are here so far. All are vertical 1080x1920.
 
 | Story | Video | Length |
 |---|---|---|
 | 1 | [Good Night, Dad, Part 1](new-30/01-good-night-dad-part-1.mp4) | 0:33 |
 | 1 | [Good Night, Dad, Part 2](new-30/01-good-night-dad-part-2.mp4) | 0:43 |
 | 1 | [Good Night, Dad, Part 3](new-30/01-good-night-dad-part-3.mp4) | 0:47 |
+| 2 | [The Lunch Thief, Part 1](new-30/02-the-lunch-thief-part-1.mp4) | 0:43 |
 <!-- /new30 -->
 
 ## Other files
