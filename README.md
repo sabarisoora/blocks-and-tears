@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**28 videos** in 27 stories, with 29 more on the way. All are vertical 1080x1920.
+**28 videos** in 32 stories, with 34 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -17,6 +17,18 @@ A 5-part mystery series.
 | Story | Videos | Script |
 |---|---|---|
 | [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · Part 2 (soon) · Part 3 (soon) · Part 4 (soon) · Part 5 (soon) | [Read](stories/eleven-bells/script.md) |
+
+## Comedies
+
+Each video is a complete story.
+
+| Story | Videos | Script |
+|---|---|---|
+| [I Joined the Army by Accident](stories/i-joined-the-army-by-accident) | Soon | [Read](stories/i-joined-the-army-by-accident/script.md) |
+| [Grandma Destroyed My Whole Team](stories/grandma-destroyed-my-whole-team) | Soon | [Read](stories/grandma-destroyed-my-whole-team/script.md) |
+| [The World's Worst Thief](stories/the-worlds-worst-thief) | Soon | [Read](stories/the-worlds-worst-thief/script.md) |
+| [I Pretended to Be a Billionaire](stories/i-pretended-to-be-a-billionaire) | Soon | [Read](stories/i-pretended-to-be-a-billionaire/script.md) |
+| [My Dog Became My Boss](stories/my-dog-became-my-boss) | Soon | [Read](stories/my-dog-became-my-boss/script.md) |
 
 ## Heart-warming stories
 
