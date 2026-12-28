@@ -24,7 +24,7 @@ What do you think it said?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](gregs-fine-part-2.mp4) · 0:49
 
 **Narrator:** It was adoption papers. From nine years ago. He signed them the week he met me.  
 There was one empty line. For me.
