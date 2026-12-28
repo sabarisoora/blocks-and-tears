@@ -42,7 +42,7 @@ Should I tell her?
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](the-girl-in-the-margins-part-3.mp4) · 0:52
 
 **Narrator:** I ran all the way to my grandpa's house. And I took the book off his shelf.
 
