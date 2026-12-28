@@ -25,7 +25,7 @@ I said, it was you! And he dropped his mop.
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](the-note-in-my-locker-part-2.mp4) · 0:49
 
 **Narrator:** The janitor couldn't read. So how did he write me a hundred and eighty notes?
 

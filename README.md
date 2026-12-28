@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**60 videos** in 33 stories, with 5 more on the way. All are vertical 1080x1920.
+**61 videos** in 33 stories, with 4 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -45,7 +45,7 @@ Each video is a complete story.
 | [A Hundred Snowmen](stories/a-hundred-snowmen) | [Part 1](stories/a-hundred-snowmen/a-hundred-snowmen-part-1.mp4) 0:41 · [Part 2](stories/a-hundred-snowmen/a-hundred-snowmen-part-2.mp4) 0:50 · [Part 3](stories/a-hundred-snowmen/a-hundred-snowmen-part-3.mp4) 0:52 | [Read](stories/a-hundred-snowmen/script.md) |
 | [Greg's Fine](stories/gregs-fine) | [Part 1](stories/gregs-fine/gregs-fine-part-1.mp4) 0:43 · [Part 2](stories/gregs-fine/gregs-fine-part-2.mp4) 0:49 · [Part 3](stories/gregs-fine/gregs-fine-part-3.mp4) 0:52 | [Read](stories/gregs-fine/script.md) |
 | [The Girl in the Margins](stories/the-girl-in-the-margins) | [Part 1](stories/the-girl-in-the-margins/the-girl-in-the-margins-part-1.mp4) 0:43 · [Part 2](stories/the-girl-in-the-margins/the-girl-in-the-margins-part-2.mp4) 0:45 · [Part 3](stories/the-girl-in-the-margins/the-girl-in-the-margins-part-3.mp4) 0:52 | [Read](stories/the-girl-in-the-margins/script.md) |
-| [The Note in My Locker](stories/the-note-in-my-locker) | [Part 1](stories/the-note-in-my-locker/the-note-in-my-locker-part-1.mp4) 0:48 · Part 2 (soon) · Part 3 (soon) | [Read](stories/the-note-in-my-locker/script.md) |
+| [The Note in My Locker](stories/the-note-in-my-locker) | [Part 1](stories/the-note-in-my-locker/the-note-in-my-locker-part-1.mp4) 0:48 · [Part 2](stories/the-note-in-my-locker/the-note-in-my-locker-part-2.mp4) 0:49 · Part 3 (soon) | [Read](stories/the-note-in-my-locker/script.md) |
 | [Nobody Came](stories/nobody-came) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) | [Read](stories/nobody-came/script.md) |
 
 ## First stories
