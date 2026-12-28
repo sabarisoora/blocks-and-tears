@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](nobody-came-part-1.mp4) · 0:46
 
 **Narrator:** I invited twenty four kids to my birthday. And nobody came.  
 I was nine. I had a paper crown. My mom made twenty four little bags.  
