@@ -51,7 +51,7 @@ It took him six weeks to read his first word.
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](the-note-in-my-locker-part-3.mp4) · 0:53
 
 **Narrator:** Mister Hale could read. Street signs. Cereal boxes. He read them out loud, to everybody.  
 Then he gave me an old box. It was full of letters. From his wife. She died ten years ago.
