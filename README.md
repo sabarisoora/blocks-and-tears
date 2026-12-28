@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**65 videos** in 33 stories. All are vertical 1080x1920.
+**66 videos** in 35 stories, with 1 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -29,6 +29,15 @@ Each video is a complete story.
 | [The World's Worst Thief](stories/the-worlds-worst-thief) | [Watch](stories/the-worlds-worst-thief/the-worlds-worst-thief.mp4) 2:05 | [Read](stories/the-worlds-worst-thief/script.md) |
 | [I Pretended to Be a Billionaire](stories/i-pretended-to-be-a-billionaire) | [Watch](stories/i-pretended-to-be-a-billionaire/i-pretended-to-be-a-billionaire.mp4) 2:12 | [Read](stories/i-pretended-to-be-a-billionaire/script.md) |
 | [My Dog Became My Boss](stories/my-dog-became-my-boss) | [Watch](stories/my-dog-became-my-boss/my-dog-became-my-boss.mp4) 2:02 | [Read](stories/my-dog-became-my-boss/script.md) |
+
+## Stories that make you cry
+
+Each video is a complete story.
+
+| Story | Videos | Script |
+|---|---|---|
+| [Nobody Waits Alone](stories/nobody-waits-alone) | [Watch](stories/nobody-waits-alone/nobody-waits-alone.mp4) 2:45 | [Read](stories/nobody-waits-alone/script.md) |
+| [One Step a Day](stories/one-step-a-day) | Soon | [Read](stories/one-step-a-day/script.md) |
 
 ## Heart-warming stories
 
