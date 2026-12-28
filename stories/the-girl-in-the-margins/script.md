@@ -22,7 +22,7 @@ It was her. What would you say?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](the-girl-in-the-margins-part-2.mp4) · 0:45
 
 **Rose:** I'm sorry, dear. I should have told you. I'm seventy four.
 
