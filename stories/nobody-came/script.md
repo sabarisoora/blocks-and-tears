@@ -55,7 +55,7 @@ So I asked him, when's yours?
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](nobody-came-part-3.mp4) · 0:58
 
 **Narrator:** I had one day to make a birthday party. For the boy who ruined mine.  
 So I called Pete, the pizza guy. He said, how many people? And I said, all of them.  
