@@ -12,13 +12,11 @@ I'm Walt. I've got a hat. And a whistle.
 
 **Joy:** Walt! It's six in the morning!
 
-**Walt:** That's Joy. She does the soup.  
-And that's Gerald. He's waiting for a bus. I said, Gerald, this is a train station.
+**Walt:** And that's Gerald. He's waiting for a bus. I said, Gerald, this is a train station.
 
 **Gerald:** Then where are the trains?
 
-**Walt:** We don't talk about that.  
-I've got two rules. One. My puncher makes a heart. One heart, one ride.  
+**Walt:** I've got two rules. One. My puncher makes a heart. One heart, one ride.  
 Two. Nobody waits alone.  
 I'm waiting too. For my little girl, Poppy. She's six. She's got yellow boots. And she's coming on the five o'clock.  
 It's almost five. It's always almost five.  
@@ -62,6 +60,11 @@ You came every day.
 **Lady:** Nobody waits alone.
 
 **Walt:** And the clock moved.  
+It was never a station. It's a home, for people who forget.  
+My girl made the signs herself.  
+Those ladies were all her. All grown up.  
+She came every day. And every day, I forgot her.  
+And the little girl? She was hers.  
 Poppy?
 
 **Lady:** Hi, Daddy.

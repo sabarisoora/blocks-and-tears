@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](one-step-a-day.mp4) · 2:46
 
 **Bo:** The girl I love is twenty. So am I. But by Sunday, I'll be eighty. And she'll still be twenty.  
 In my world, there's a town in the sky. And time is slow up there. One day for them, is ten years for us.  

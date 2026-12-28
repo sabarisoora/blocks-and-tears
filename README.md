@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**66 videos** in 35 stories, with 1 more on the way. All are vertical 1080x1920.
+**67 videos** in 35 stories. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -37,7 +37,7 @@ Each video is a complete story.
 | Story | Videos | Script |
 |---|---|---|
 | [Nobody Waits Alone](stories/nobody-waits-alone) | [Watch](stories/nobody-waits-alone/nobody-waits-alone.mp4) 2:45 | [Read](stories/nobody-waits-alone/script.md) |
-| [One Step a Day](stories/one-step-a-day) | Soon | [Read](stories/one-step-a-day/script.md) |
+| [One Step a Day](stories/one-step-a-day) | [Watch](stories/one-step-a-day/one-step-a-day.mp4) 2:46 | [Read](stories/one-step-a-day/script.md) |
 
 ## Heart-warming stories
 
