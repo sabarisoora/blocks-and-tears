@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](the-girl-in-the-margins-part-1.mp4) · 0:43
 
 **Narrator:** I fell in love with somebody's handwriting. In a library book.  
 It was a boring old book. But next to one line, in blue pen, she wrote, this is a lie.  
