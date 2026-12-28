@@ -47,7 +47,7 @@ Would you go home?
 
 ## Part 3
 
-Video coming soon.
+[Watch the video](gregs-fine-part-3.mp4) · 0:52
 
 **Narrator:** I called him at two in the morning. I just said, Greg?
 
