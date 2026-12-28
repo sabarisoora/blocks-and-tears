@@ -4,7 +4,7 @@
 
 ## Part 1
 
-Video coming soon.
+[Watch the video](the-note-in-my-locker-part-1.mp4) · 0:48
 
 **Narrator:** On the worst day of my life, there was a note in my locker.  
 I was failing every class. I ate lunch in the bathroom. And that day, I came to say goodbye to nobody.  
