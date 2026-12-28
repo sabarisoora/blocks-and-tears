@@ -29,7 +29,7 @@ Who do you think he called?
 
 ## Part 2
 
-Video coming soon.
+[Watch the video](nobody-came-part-2.mp4) · 0:50
 
 **Narrator:** Sixty pizza guys. On sixty bikes. In my street. Honking happy birthday.  
 Then a fire truck. Then the ice cream man. Then people I never met.  
