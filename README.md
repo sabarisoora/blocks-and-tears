@@ -36,7 +36,7 @@ Each video is a complete story.
 
 | Story | Videos | Script |
 |---|---|---|
-| [Nobody Waits Alone](stories/nobody-waits-alone) | [Watch](stories/nobody-waits-alone/nobody-waits-alone.mp4) 2:45 | [Read](stories/nobody-waits-alone/script.md) |
+| [Nobody Waits Alone](stories/nobody-waits-alone) | [Watch](stories/nobody-waits-alone/nobody-waits-alone.mp4) 2:58 | [Read](stories/nobody-waits-alone/script.md) |
 | [One Step a Day](stories/one-step-a-day) | [Watch](stories/one-step-a-day/one-step-a-day.mp4) 2:46 | [Read](stories/one-step-a-day/script.md) |
 
 ## Heart-warming stories

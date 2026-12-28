@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-[Watch the video](nobody-waits-alone.mp4) · 2:45
+[Watch the video](nobody-waits-alone.mp4) · 2:58
 
 **Walt:** Every day, a lady sits next to me, and waits for her dad. He never comes. So why does she keep smiling at me?  
 I run the best train station in the world. We've never had a train.  
