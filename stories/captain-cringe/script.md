@@ -193,7 +193,7 @@ Captain Perfect, was my uncle.
 
 ## Part 5: That's My Dad
 
-Video coming soon.
+[Watch the video](captain-cringe-part-5.mp4) · 2:10
 
 **Milo:** To save my dad, I had to do the most embarrassing thing in the history of the world.  
 So I walked into a stadium, with forty thousand people in it. And I took the microphone.  
