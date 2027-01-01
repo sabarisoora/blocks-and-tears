@@ -4,7 +4,7 @@
 
 ## Part 1: The Worst Power in the World
 
-Video coming soon.
+[Watch the video](captain-cringe-part-1.mp4) · 2:01
 
 **Milo:** My pants fell down in front of the whole school. And one minute later, I was holding a bus over my head.  
 That's my super power. The more embarrassed I get, the stronger I am.  
@@ -14,6 +14,7 @@ In Sunny Bay, everybody gets a power when they turn thirteen. The mailman can fl
 
 **Milo:** So on my birthday, I stood on the machine. The whole class held its breath. And it said, zero.  
 Not low. Zero. A potato got two.  
+So I tried to find my power. I tried to fly. I tried to breathe fire. I tried to talk to a pigeon. It threw up.  
 But that was not the worst thing in my life. The worst thing in my life, was my dad.  
 My dad sells hot dogs. Out of a car, shaped like a hot dog. Dressed as a hot dog. And every single day, at three o'clock, he dances outside my school.
 
@@ -22,7 +23,11 @@ My dad sells hot dogs. Out of a car, shaped like a hot dog. Dressed as a hot dog
 **Milo:** Everybody laughed. Is that your dad, they said. And I said what I always said.  
 I don't know that man.  
 He heard me. He just smiled. And he kept on dancing.  
-Then came Friday. I ran past him so fast, that my belt got stuck on the gate. I kept going. My pants did not.  
+I asked him once. Dad, why do you do it? And he said.
+
+**Hank (Dad):** Because it's three o'clock, sausage.
+
+**Milo:** Then came Friday. I ran past him so fast, that my belt got stuck on the gate. I kept going. My pants did not.  
 Four hundred people. Every phone. And my underwear had ducks on it.  
 My face went red. Then my hands went hot. And then, I heard the scream.  
 The school bus was rolling down the hill. No driver. Thirty kids inside. And everybody with a real power, just froze.  
@@ -33,6 +38,7 @@ It wasn't even heavy. It was like lifting a pillow.
 **Dot:** Milo. You're holding a bus. Also, nice ducks.
 
 **Milo:** So I was not a zero. I was the strongest boy in the world. But only, when I wanted to disappear.  
+They asked me how I did it. I said, I don't know. They asked me where my pants were. I said, I don't know that either.  
 I ran to tell my dad. He was in the alley, all alone. His hot dog car had a flat tire.  
 And he was changing it. With one hand. And holding up the whole car, with the other.
 
@@ -64,7 +70,13 @@ So Dot became my manager. She made a list. A hundred embarrassing things.
 **Dot:** Number three. Your baby video. On the big screen. The bath one.
 
 **Milo:** I stopped a train. With my forehead.  
+One time, a waiter told me, enjoy your meal. And I said, you too. I could have lifted the moon.  
 I wore a sock for a mask. They called me, Captain Cringe. The whole city laughed at me, every day. And every day, I got stronger.  
+That night, my dad watched me on the news. He clapped so hard, he fell over.
+
+**Hank (Dad):** That's my boy! That's my boy!
+
+**Milo:** And I said, please, don't tell people you know me. And he said, okay, sausage.  
 Then I met the real hero. Captain Perfect. He never falls. He never sweats. He has a statue, and the statue has a statue.
 
 **Captain Perfect:** Love your work, little guy. So brave. I could never let people see me like that.
@@ -105,6 +117,7 @@ How long have you been doing this?
 **Hank (Dad):** Every day. At three o'clock. For thirteen years.
 
 **Milo:** At three, the big tide comes in. So at three, he has to be the strongest man in the world.  
+He missed every party. He missed every film. Every day, at five to three, he looked at his watch, and he ran. I thought he was just weird.  
 So at three, he has to be the most embarrassed man in the world. And I finally understood. The car. The suit. The song.
 
 **Hank (Dad):** I tried everything, sausage. I fell in a wedding cake. I asked a lamp to marry me. She said no.  
@@ -113,6 +126,7 @@ But after a while, you stop caring what strangers think. There was only one thin
 **Milo:** And I saw it. The school gate. Everybody laughing. And me.  
 I don't know that man.  
 That was it. That was where he got his power. From me.  
+I told people he was my uncle. I told them he was my driver. Once, I told a teacher, he was a real hot dog.  
 Every day, I broke his heart. And every day, he carried it down here. And he used it, to save us all.  
 Why didn't you tell me?
 
@@ -153,11 +167,13 @@ The bus with no driver. The falling plane. The big wheel. It was all him. He bro
 
 **Milo:** That night, my mom was on the beach, pulling people out of the water. She saved sixty one. Then she went back, for one more.  
 And my dad held that wall with his bare hands, until the sun came up. And he never told anyone.  
+All he said was, she was brave. And then he put on the suit. Because a sad man isn't embarrassed. And the wall needs embarrassed.  
 Then Perfect turned on the camera. He fixed his hair. And he told the whole city.
 
 **Captain Perfect:** It's the hot dog man! He broke the wall! He wants to drown us all!
 
 **Milo:** And they believed him. Of course they did. Look at his teeth.  
+People threw away their hot dogs. They painted over his car. One man shouted at a sausage.  
 I shouted the truth, until I had no voice left. But I was just a boy, with a sock on his face.
 
 **Dot:** Milo! The pigeons found your dad! He's still holding it. But the water's up to his chin.
@@ -165,6 +181,10 @@ I shouted the truth, until I had no voice left. But I was just a boy, with a soc
 **Milo:** So I swam down. And there he was. Still pushing. Still in that stupid suit.
 
 **Hank (Dad):** You know what's funny? I was never embarrassed by the dancing. I loved it. You used to dance with me. When you were three.
+
+**Milo:** I'm not leaving you!
+
+**Hank (Dad):** You have to, sausage. Somebody has to embarrass me.
 
 **Milo:** Then he picked me up. And with the last strength he had, he threw me out. And the iron door closed. And he was on the other side.  
 All I had left was his old photo. Two young heroes, in two silly capes. My dad. And a boy with perfect teeth.  
@@ -179,6 +199,7 @@ Video coming soon.
 So I walked into a stadium, with forty thousand people in it. And I took the microphone.  
 My dad was under the city, holding back the sea. My uncle, Captain Perfect, told everyone he was a monster. And I only get strong, when I'm embarrassed.  
 So I tried everything. I danced. I burped the alphabet. I kissed a mop.  
+I waved, at forty thousand people, who weren't waving at me.  
 Nothing. I wasn't embarrassed anymore. I just didn't care what they thought. And that was the problem.
 
 **Captain Perfect:** Could somebody get this child off my stage?
@@ -199,8 +220,13 @@ Nobody helped him. Then a hand came down. It had mustard on it.
 
 **Hank (Dad):** Come on, little brother. You never had to be perfect. You just had to come home.
 
-**Milo:** My dad was wet. He was tired. He had a fish in his suit. And he was alive.  
-On Monday, the wall didn't need him anymore. But at three o'clock, he came to the gate anyway. And somebody asked me, who's that?  
+**Milo:** Now my uncle sells hot dogs too. He's terrible at it. But people like him more, now that he's bad at something.  
+My dad was wet. He was tired. He had a fish in his suit. And he was alive.  
+I'm sorry, dad. For every single day.
+
+**Hank (Dad):** Every single day, I got to see you at three o'clock. That was the best part.
+
+**Milo:** On Monday, the wall didn't need him anymore. But at three o'clock, he came to the gate anyway. And somebody asked me, who's that?  
 That's my dad.  
 And I put on my own hot dog suit.  
 Who embarrassed you, because they loved you?
