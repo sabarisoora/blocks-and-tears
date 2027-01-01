@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**70 videos** in 38 stories, with 4 more on the way. All are vertical 1080x1920.
+**71 videos** in 38 stories, with 3 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -17,7 +17,7 @@ A 5-part mystery series.
 | Story | Videos | Script |
 |---|---|---|
 | [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · [Part 2](stories/eleven-bells/eleven-bells-part-2.mp4) 2:02 · [Part 3](stories/eleven-bells/eleven-bells-part-3.mp4) 2:01 · [Part 4](stories/eleven-bells/eleven-bells-part-4.mp4) 2:03 · [Part 5](stories/eleven-bells/eleven-bells-part-5.mp4) 2:09 | [Read](stories/eleven-bells/script.md) |
-| [Captain Cringe](stories/captain-cringe) | [Part 1](stories/captain-cringe/captain-cringe-part-1.mp4) 2:04 · Part 2 (soon) · Part 3 (soon) · Part 4 (soon) · Part 5 (soon) | [Read](stories/captain-cringe/script.md) |
+| [Captain Cringe](stories/captain-cringe) | [Part 1](stories/captain-cringe/captain-cringe-part-1.mp4) 2:04 · [Part 2](stories/captain-cringe/captain-cringe-part-2.mp4) 2:20 · Part 3 (soon) · Part 4 (soon) · Part 5 (soon) | [Read](stories/captain-cringe/script.md) |
 
 ## Comedies
 

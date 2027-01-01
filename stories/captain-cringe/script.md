@@ -46,7 +46,7 @@ And he was changing it. With one hand. And holding up the whole car, with the ot
 
 ## Part 2: Captain Cringe
 
-Video coming soon.
+[Watch the video](captain-cringe-part-2.mp4) · 2:20
 
 **Milo:** To stop a falling plane, I had to read my love poem. To my math teacher. In front of nine thousand people.  
 Roses are red. Triangles are blue. I failed the test. But I'd pass out for you.  
