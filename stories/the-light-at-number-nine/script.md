@@ -6,8 +6,8 @@ Every spoken line is below, with who says it.
 
 [Watch the video](the-light-at-number-nine.mp4) · 2:44
 
-**Ollie:** Every night, an old lady left her light on for her son. But her son died forty years ago.  
-I found out who the light was really for, on the night it went out.  
+**Ollie:** Every night, for ten years, the old lady at number nine watched me from her window. And she wrote something down.  
+Then one night, she was gone. So I opened her book.  
 I was seven. My mom worked nights at the hospital. So every evening, I walked home alone, in the dark.  
 Our street had one lamp. It was broken. And I was scared of everything. Shadows. Cats. One time, a bin.  
 Then one night, a light came on. It was old Nell, at number nine.
