@@ -4,7 +4,7 @@
 
 ## Part 1: The Worst Power in the World
 
-[Watch the video](captain-cringe-part-1.mp4) · 2:01
+[Watch the video](captain-cringe-part-1.mp4) · 2:04
 
 **Milo:** My pants fell down in front of the whole school. And one minute later, I was holding a bus over my head.  
 That's my super power. The more embarrassed I get, the stronger I am.  
