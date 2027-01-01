@@ -143,7 +143,7 @@ Would you have said it?
 
 ## Part 4: The Man With the Perfect Teeth
 
-Video coming soon.
+[Watch the video](captain-cringe-part-4.mp4) · 2:15
 
 **Milo:** I told my dad I was proud of him. And it broke the wall that holds back the sea.  
 Ten seconds later, we were under water.  
