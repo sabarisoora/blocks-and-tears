@@ -4,7 +4,7 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**68 videos** in 37 stories, with 1 more on the way. All are vertical 1080x1920.
+**69 videos** in 38 stories, with 5 more on the way. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
@@ -17,6 +17,7 @@ A 5-part mystery series.
 | Story | Videos | Script |
 |---|---|---|
 | [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · [Part 2](stories/eleven-bells/eleven-bells-part-2.mp4) 2:02 · [Part 3](stories/eleven-bells/eleven-bells-part-3.mp4) 2:01 · [Part 4](stories/eleven-bells/eleven-bells-part-4.mp4) 2:03 · [Part 5](stories/eleven-bells/eleven-bells-part-5.mp4) 2:09 | [Read](stories/eleven-bells/script.md) |
+| [Captain Cringe](stories/captain-cringe) | Part 1 (soon) · Part 2 (soon) · Part 3 (soon) · Part 4 (soon) · Part 5 (soon) | [Read](stories/captain-cringe/script.md) |
 
 ## Comedies
 
@@ -39,7 +40,7 @@ Each video is a complete story.
 | [Nobody Waits Alone](stories/nobody-waits-alone) | [Watch](stories/nobody-waits-alone/nobody-waits-alone.mp4) 2:58 | [Read](stories/nobody-waits-alone/script.md) |
 | [One Step a Day](stories/one-step-a-day) | [Watch](stories/one-step-a-day/one-step-a-day.mp4) 2:46 | [Read](stories/one-step-a-day/script.md) |
 | [The Light at Number Nine](stories/the-light-at-number-nine) | [Watch](stories/the-light-at-number-nine/the-light-at-number-nine.mp4) 2:44 | [Read](stories/the-light-at-number-nine/script.md) |
-| [Two Hundred Drawings](stories/two-hundred-drawings) | Soon | [Read](stories/two-hundred-drawings/script.md) |
+| [Two Hundred Drawings](stories/two-hundred-drawings) | [Watch](stories/two-hundred-drawings/two-hundred-drawings.mp4) 2:32 | [Read](stories/two-hundred-drawings/script.md) |
 
 ## Heart-warming stories
 

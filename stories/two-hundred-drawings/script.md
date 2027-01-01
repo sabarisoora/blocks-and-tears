@@ -4,7 +4,7 @@ Every spoken line is below, with who says it.
 
 ## Script
 
-Video coming soon.
+[Watch the video](two-hundred-drawings.mp4) · 2:32
 
 **Toby:** One old man bought every drawing I ever made.  
 Then I went inside his house. And every single one, was hanging upside down.  
