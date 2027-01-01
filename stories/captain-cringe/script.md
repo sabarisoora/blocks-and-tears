@@ -100,7 +100,7 @@ What was my dad late for?
 
 ## Part 3: Three O'Clock
 
-Video coming soon.
+[Watch the video](captain-cringe-part-3.mp4) · 2:05
 
 **Milo:** For thirteen years, I was ashamed of my dad. Then I saw what he was holding up.  
 It was the sea. All of it.  
