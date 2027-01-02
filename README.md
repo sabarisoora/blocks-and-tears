@@ -4,20 +4,28 @@
 
 Short, blocky 3D stories with a twist. Instagram: [@blocksandtears](https://www.instagram.com/blocksandtears)
 
-**74 videos** in 38 stories. All are vertical 1080x1920.
+**75 videos** in 39 stories. All are vertical 1080x1920.
 
 Each story has its own folder in [`stories`](stories) with its videos and its script.
 
 **[Download everything as a ZIP](https://github.com/sabarisoora/blocks-and-tears/archive/refs/heads/main.zip)**
 
-## Eleven Bells
+## Series
 
-A 5-part mystery series.
+One story in several parts. Watch them in order.
 
 | Story | Videos | Script |
 |---|---|---|
 | [Eleven Bells](stories/eleven-bells) | [Part 1](stories/eleven-bells/eleven-bells-part-1.mp4) 2:02 · [Part 2](stories/eleven-bells/eleven-bells-part-2.mp4) 2:02 · [Part 3](stories/eleven-bells/eleven-bells-part-3.mp4) 2:01 · [Part 4](stories/eleven-bells/eleven-bells-part-4.mp4) 2:03 · [Part 5](stories/eleven-bells/eleven-bells-part-5.mp4) 2:09 | [Read](stories/eleven-bells/script.md) |
 | [Captain Cringe](stories/captain-cringe) | [Part 1](stories/captain-cringe/captain-cringe-part-1.mp4) 2:04 · [Part 2](stories/captain-cringe/captain-cringe-part-2.mp4) 2:20 · [Part 3](stories/captain-cringe/captain-cringe-part-3.mp4) 2:05 · [Part 4](stories/captain-cringe/captain-cringe-part-4.mp4) 2:15 · [Part 5](stories/captain-cringe/captain-cringe-part-5.mp4) 2:10 | [Read](stories/captain-cringe/script.md) |
+
+## Something different every time
+
+Horror, romance, sports, space, crime. Each video is a complete story.
+
+| Story | Videos | Script |
+|---|---|---|
+| [Don't Open the Door](stories/dont-open-the-door) | [Watch](stories/dont-open-the-door/dont-open-the-door.mp4) 2:00 | [Read](stories/dont-open-the-door/script.md) |
 
 ## Comedies
 
